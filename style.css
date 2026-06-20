@@ -1,0 +1,45 @@
+/* Bu?c 3: Th? n?i dung (body) - Thay d?i h? phông ch? và kích thu?c ch? */
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+/* Bu?c 4: Th? tiêu d? (header) - Thay d?i màu n?n */
+header {
+    background-color: #f4f4f4;
+}
+
+/* Bu?c 5: Th? nav (thanh di?u hu?ng) - Thay d?i màu n?n */
+nav {
+    background-color: #333333;
+}
+
+/* Bu?c 6: Th? chính (main) - Thay d?i màu n?n và kích thu?c phông ch? */
+main {
+    background-color: #ffffff;
+    font-size: 1.1rem;
+}
+
+/* Bu?c 7: Th? chân trang (footer) - Thay d?i màu n?n */
+footer {
+    background-color: #222222;
+}
+
+/* Bu?c 8: Th? danh sách (li) - Thay d?i thu?c tính hi?n th? và chi?u r?ng */
+/* (Ví d? d? chuy?n menu d?c thành menu ngang, b?n có th? dùng inline-block) */
+li {
+    display: inline-block;
+    width: auto; 
+}
+
+/* Bu?c 9: Th? h1 - Can ch?nh van b?n, h? phông ch? và màu s?c */
+h1 {
+    text-align: center;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    color: #1a73e8;
+}
+
+/* Bu?c 10: Th? p (do?n van) - Thay d?i chi?u cao dòng (kho?ng cách dòng) */
+p {
+    line-height: 1.6;
+}
